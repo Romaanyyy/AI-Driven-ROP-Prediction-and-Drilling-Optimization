@@ -189,21 +189,21 @@ AI-Driven-ROP-Prediction-and-Drilling-Optimization/
 
 ### Upload Interface
 
-![Upload Interface](screenshots/upload_interface.png)
+![Upload Interface](upload_interface.png)
 
 ### AI Analysis Process
 
-![AI Analysis Process](screenshots/analysis_process.png)
+![AI Analysis Process](analysis_process.png)
 
 
 ### Optimization Dashboard
 
-![Optimization Dashboard](screenshots/optimization_ROP.png)
+![Optimization Dashboard](optimization_ROP.png)
 
 
 ### Optimized Parameters Dashboard
 
-![Optimized Parameters Dashboard](screenshots/Optimized_Parameters_Dashboard.png)
+![Optimized Parameters Dashboard](Optimized_Parameters_Dashboard.png)
 
 ---
 
